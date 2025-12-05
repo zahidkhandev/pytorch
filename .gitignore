@@ -1,0 +1,65 @@
+# -----------------------------------------------------------------------------
+# Operating System and Environment files
+# -----------------------------------------------------------------------------
+.DS_Store # Mac
+*~ # Linux/Unix temp files
+.env # Environment variables file
+
+# -----------------------------------------------------------------------------
+# Python / Virtual Environment
+# -----------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+# Virtual environment directories
+venv/
+.venv/
+env/
+# Pip environment variables
+pip-log.txt
+.pip_log
+# Distribution and build artifacts
+.tox/
+.coverage
+.cache
+.hypothesis
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# -----------------------------------------------------------------------------
+# PyTorch / Machine Learning
+# -----------------------------------------------------------------------------
+# Model checkpoints, saved models, and logs
+*.pt
+*.pth
+*.tar
+*.chkpt
+runs/
+logs/
+checkpoints/
+artifacts/
+saved_models/
+
+# Datasets and large files (use DVC or Git LFS if you need to track these)
+data/
+datasets/
+input/
+output/
+
+# TensorBoard logs and experiment trackers
+tb_logs/
+wandb/
+mlruns/
+
+# PyTorch specific caching
+.pytorch_temp/
+
+# -----------------------------------------------------------------------------
+# IDE and Editor files
+# -----------------------------------------------------------------------------
+.idea/ # IntelliJ / PyCharm
+*.iml
+.vscode/ # VS Code
